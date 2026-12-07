@@ -1,0 +1,74 @@
+{
+  "reduction": {
+    "reduces_to": "c * z**3",
+    "c": "V*Q",
+    "valid": true
+  },
+  "symbolic": {
+    "p_equals_a": "1/(10*N)",
+    "prob_all_match_lower": "9/10",
+    "for_N_positive": ">=0.9",
+    "excess_under_D1_lower": "1/(4 p**5)",
+    "optimal_D1_upper": "1-p"
+  },
+  "numeric": [
+    {
+      "N": 10,
+      "a": 0.01,
+      "p": 0.01,
+      "c_min_for_D0": 499999.99999999994,
+      "loss_D1_at_cmin": 2500000000.2474995,
+      "claimed_lower": 2499999999.9999995,
+      "prob_all_match": 0.9043820750088044,
+      "lower_bound_prob": 0.9
+    },
+    {
+      "N": 20,
+      "a": 0.005,
+      "p": 0.005,
+      "c_min_for_D0": 3999999.9999999995,
+      "loss_D1_at_cmin": 80000000000.24873,
+      "claimed_lower": 79999999999.99998,
+      "prob_all_match": 0.9046104802746175,
+      "lower_bound_prob": 0.9
+    },
+    {
+      "N": 50,
+      "a": 0.002,
+      "p": 0.002,
+      "c_min_for_D0": 62499999.99999999,
+      "loss_D1_at_cmin": 7812500000000.247,
+      "claimed_lower": 7812499999999.999,
+      "prob_all_match": 0.9047468180040357,
+      "lower_bound_prob": 0.9
+    }
+  ],
+  "exact_D1_optimum": {
+    "10": {
+      "a": 0.01,
+      "p": 0.01,
+      "c_star": 9.899999999019901e-05,
+      "loss_star": 0.98999999990199,
+      "loss_c0": 0.99
+    },
+    "100": {
+      "a": 0.001,
+      "p": 0.001,
+      "c_star": 9.989999999999988e-07,
+      "loss_star": 0.998999999999999,
+      "loss_c0": 0.999
+    }
+  },
+  "failure_bound": {
+    "10": {
+      "e": 0.9043820750088044,
+      "unavoidable_failure": 0.47489528854372526,
+      "percent": 47.48952885437252
+    },
+    "100": {
+      "e": 0.9047921471137089,
+      "unavoidable_failure": 0.4750083354158727,
+      "percent": 47.50083354158727
+    }
+  }
+}
